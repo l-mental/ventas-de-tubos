@@ -1,11 +1,14 @@
-<div align="center">
+# TIGRE Bolivia — Sistema de Inventario, POS y Cotizaciones (Bs)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Sistema de gestión de inventario y punto de venta diseñado para distribuidoras de **tubos, cañerías y conexiones TIGRE** con precios y proformas en **Bolivianos (Bs)**.
 
-  <h1>Built with AI Studio</h2>
+## Despliegue en Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+El proyecto ya incluye `vercel.json` configurado para SPA estática con Vite:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Sube este repositorio a GitHub, GitLab o Bitbucket (o usa `npx vercel` desde la terminal).
+2. En Vercel, importa el proyecto:
+   - **Framework Preset:** `Vite`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+3. Haz clic en **Deploy**. No requiere variables de entorno obligatorias ni servidor backend; los datos operan con almacenamiento local persistente (`localStorage`) y exportación en CSV/PDF.
